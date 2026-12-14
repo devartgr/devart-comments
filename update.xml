@@ -6,16 +6,16 @@
         <element>pkg_devartcomments</element>
         <type>package</type>
         <client>site</client>
-        <version>1.1.4</version>
-        <infourl title="DevArt Comments">https://github.com/devartgr/joomla-devart-comments</infourl>
+        <version>1.1.5</version>
+        <infourl title="DevArt Comments">https://github.com/devartgr/devart-comments</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/devartgr/joomla-devart-comments/releases/download/v1.1.4/pkg_devartcomments_v1.1.4.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/devartgr/devart-comments/releases/download/v1.1.5/pkg_devartcomments_v1.1.5.zip</downloadurl>
         </downloads>
-        <sha256>7ea09508822687ac960ade6ac67eb0328bae6fd37d9c0e1c418c0f4c04335951</sha256>
+        <sha256>33edcc5154fff628db6d2d3591f5f4e34508322825fc75aa4fd906276b494b36</sha256>
         <tags>
             <tag>stable</tag>
         </tags>
-        <changelogurl>https://raw.githubusercontent.com/devartgr/joomla-devart-comments/main/changelog.xml</changelogurl>
+        <changelogurl>https://raw.githubusercontent.com/devartgr/devart-comments/main/changelog.xml</changelogurl>
         <targetplatform name="joomla" version="6.*" />
         <php_minimum>8.3.0</php_minimum>
         <maintainer>Kostas Stathopoulos</maintainer>

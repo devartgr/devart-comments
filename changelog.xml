@@ -3,15 +3,17 @@
     <changelog>
         <element>pkg_devartcomments</element>
         <type>package</type>
-        <version>1.1.4</version>
-        <fix>
-            <item>PHP file headers and XML license tags use the Joomla-standard GNU GPL v2 or later notice for JED PH1 compatibility</item>
-            <item>LICENSE.txt included in package members</item>
-        </fix>
+        <version>1.1.5</version>
+        <change>
+            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
+            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
+            <item>GitHub repository renamed to devart-comments; update and changelog URLs updated</item>
+            <item>Dashboard external hubs for GitHub, JED and Demo with support note</item>
+        </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartcomments package only</item>
-            <item>Safe update from 1.1.3</item>
+            <item>Safe update from 1.1.4</item>
         </note>
     </changelog>
 </changelogs>
