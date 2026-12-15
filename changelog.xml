@@ -3,17 +3,17 @@
     <changelog>
         <element>pkg_devartcomments</element>
         <type>package</type>
-        <version>1.1.5</version>
+        <version>1.1.6</version>
         <change>
-            <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>
-            <item>Full GPL-3.0 license text shipped in the package ZIP and every inner extension ZIP</item>
-            <item>GitHub repository renamed to devart-comments; update and changelog URLs updated</item>
-            <item>Dashboard external hubs for GitHub, JED and Demo with support note</item>
+            <item>Login return URL uses the host page (data-login-url / request return) with Uri::isInternal — not the formState JSON endpoint</item>
+            <item>formState and powChallenge coerce item_id through an INT filter so item_id[] returns JSON instead of HTTP 500</item>
+            <item>Installer recovery CREATE for reports includes dedupe_hash; guarded ALTER + 1.0.65-style backfill before UNIQUE</item>
+            <item>Guest session token hash migration uses a cloned params Registry and checks Extension::store() inside a DB transaction</item>
         </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartcomments package only</item>
-            <item>Safe update from 1.1.4</item>
+            <item>Safe update from 1.1.5</item>
         </note>
     </changelog>
 </changelogs>
