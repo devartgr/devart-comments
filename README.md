@@ -6,7 +6,7 @@ cache-safe write endpoints, and Cloudflare-friendly frontend behaviour.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-1.1.6-orange)
+![Release](https://img.shields.io/badge/Version-1.2.0-orange)
 ![License](https://img.shields.io/badge/License-GPLv3%2B-red)
 
 ---
@@ -24,16 +24,16 @@ DevArt Comments is a Joomla 6 package with:
 - `mod_devartcomments_latest` — latest comments module (context source selector)
 
 Comments are keyed by `context` + `item_id` so articles ship first and Video /
-Business / Events (and later Shop) can attach without schema forks. Host
-products stay thin: Comments owns ACL, OTP, storage, and markup.
+Business / Events / Documents (and later Shop) can attach without schema forks.
+Host products stay thin: Comments owns ACL, OTP, storage, and markup.
 
 The extension targets Joomla 6, PHP 8.3+, Full Page Cache, and Cloudflare.
 
 ---
 
-## Version 1.1.6
+## Version 1.2.0
 
-DevArt Comments **1.1.6** is the current public release (first public was 1.1.0).
+DevArt Comments **1.2.0** is the current public release (first public was 1.1.0).
 
 ### Highlights
 
@@ -41,18 +41,20 @@ DevArt Comments **1.1.6** is the current public release (first public was 1.1.0)
   likes, reports, and reply subscriptions
 - Bot protection: PoW / reCAPTCHA v2 / Turnstile
 - Admin moderation, bans, per-item overrides, privacy tools, job queue
-- Multi-context policies for Video / Business / Events (`enable_*` default Off)
+- Multi-context policies for Video / Business / Events / Documents
+  (`enable_*` default Off)
 - Denylist exclusions + Latest Comments module source selector
 - 15 language packs (`en-GB`, `el-GR`, `fr-FR`, `de-DE`, `es-ES`, `it-IT`,
   `pt-BR`, `cs-CZ`, `nl-NL`, `pl-PL`, `ru-RU`, `uk-UA`, `ja-JP`, `tr-TR`,
   `zh-CN`)
+- **1.2.0:** Documents host wiring (`com_devartdocuments.item`) — ACL, URL
+  purge resolver, author notify, settings/module; keep `enable_documents` Off
+  until the Documents thin plugin + pair-QA; Settings Comment tab + exclusions
+  under enables; guest OTP Verify primary / Resend secondary (+ CAPTCHA refresh)
 - **1.1.6:** Login return uses host page URL; INT filter on formState/powChallenge;
   reports `dedupe_hash` recovery repair; guest token migration store check
 - **1.1.5:** GPL-3.0-or-later packaging; GitHub repo `devart-comments`; dashboard
   hubs for GitHub / JED / Demo
-- **1.1.4:** Joomla-standard GPL license notices in all PHP headers / XML
-  manifests + `LICENSE.txt` (JED PH1)
-- **1.1.3:** Cloudflare purge reliability and host-aware cache/ACL fixes
 
 ### Requirements
 
@@ -61,7 +63,7 @@ DevArt Comments **1.1.6** is the current public release (first public was 1.1.0)
 
 ### Safe update
 
-Safe update from `1.1.5` using the full `pkg_devartcomments` package only.
+Safe update from `1.1.6` using the full `pkg_devartcomments` package only.
 Also safe install on a new site, or update from late `1.0.x` / `1.1.x` builds.
 
 ---
@@ -80,7 +82,7 @@ No Joomla 3/4/5 or PHP 8.2-and-below compatibility.
 
 1. Download:
 
-   `pkg_devartcomments_v1.1.6.zip`
+   `pkg_devartcomments_v1.2.0.zip`
 
 2. Open Joomla administrator.
 
@@ -118,8 +120,8 @@ install individual package members by hand.
 Cloudflare URL purge (if used) is configured in **DevArt Utils**, not in the
 Comments “Clear Joomla page cache” switch.
 
-Keep `enable_video` / `enable_business` / `enable_events` Off until the matching
-host thin plugin is installed and pair-QA passes.
+Keep `enable_video` / `enable_business` / `enable_events` / `enable_documents`
+Off until the matching host thin plugin is installed and pair-QA passes.
 
 ---
 
@@ -127,7 +129,7 @@ host thin plugin is installed and pair-QA passes.
 
 Latest release:
 
-`pkg_devartcomments_v1.1.6.zip`
+`pkg_devartcomments_v1.2.0.zip`
 
 GitHub releases:
 
@@ -135,11 +137,11 @@ https://github.com/devartgr/devart-comments/releases
 
 Direct download:
 
-https://github.com/devartgr/devart-comments/releases/download/v1.1.6/pkg_devartcomments_v1.1.6.zip
+https://github.com/devartgr/devart-comments/releases/download/v1.2.0/pkg_devartcomments_v1.2.0.zip
 
 SHA-256:
 
-`a7d6c51f94422c0623714ebd79024f484b0b375cdecb3b8624208efd38c2008a`
+`350881bf863cc57ccbf2231fe5408c517800e6735009cff545e66aa3eda7960b`
 
 ---
 

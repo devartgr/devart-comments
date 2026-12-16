@@ -3,17 +3,26 @@
     <changelog>
         <element>pkg_devartcomments</element>
         <type>package</type>
-        <version>1.1.6</version>
+        <version>1.2.0</version>
         <change>
-            <item>Login return URL uses the host page (data-login-url / request return) with Uri::isInternal — not the formState JSON endpoint</item>
-            <item>formState and powChallenge coerce item_id through an INT filter so item_id[] returns JSON instead of HTTP 500</item>
-            <item>Installer recovery CREATE for reports includes dedupe_hash; guarded ALTER + 1.0.65-style backfill before UNIQUE</item>
-            <item>Guest session token hash migration uses a cloned params Registry and checks Extension::store() inside a DB transaction</item>
+            <item>Documents host (Comments side): DocumentsContextAccess / DocumentsAccessService, URL resolver, author notifier</item>
+            <item>Settings enable_documents (default Off) and Documents category denylist</item>
+            <item>Admin and latest-module context options for com_devartdocuments.item</item>
+            <item>Documents admin/CLI SEF URLs match Documents routing (category segment); SiteRouteAbsolute ignores /administrator base</item>
+            <item>Batch Documents ACL filter; notification ACL/exclusion re-check; counters gated by enable_documents</item>
+            <item>Preserve valid /docs/docs/ paths; stringURLSafe aliases; prefer Documents routing_menu_item</item>
+            <item>Reject blocked users for notification mail; author send-time re-check</item>
+            <item>Author/subscriber share parent-thread visibility; sync mail fallback re-resolves recipients</item>
+            <item>Settings: exclusions under each enable switch; Comment tab; empty denylist save clears (KDC-120-02)</item>
+            <item>Guest OTP: after send, Verify is primary and Send becomes quiet Resend</item>
+            <item>Guest OTP Resend re-shows and refreshes reCAPTCHA or Turnstile when a new token is required</item>
+            <item>Guest OTP clears CAPTCHA token after successful send so Resend cannot reuse it</item>
         </change>
         <note>
             <item>Requires Joomla 6.0+ and PHP 8.3+</item>
             <item>Install or update using the full pkg_devartcomments package only</item>
-            <item>Safe update from 1.1.5</item>
+            <item>Keep enable_documents Off until the Documents thin host plugin is installed and pair-QA passes</item>
+            <item>Safe update from 1.1.6</item>
         </note>
     </changelog>
 </changelogs>
